@@ -7,7 +7,8 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <java.version>25</java.version>
-        <groovy.version>4.0.24</groovy.version>
+        <groovy.version>4.0.30</groovy.version>
+        <spring-framework.version>6.2.7</spring-framework.version>
     </properties>
     <parent>
         <groupId>org.springframework.boot</groupId>
@@ -46,6 +47,11 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <configuration>
                     <useModulePath>false</useModulePath>
+                    <includes>
+                        <include>**/*Test.*</include>
+                        <include>**/*Tests.*</include>
+                        <include>**/*Spec.*</include>
+                    </includes>
                 </configuration>
             </plugin>
         </plugins>
